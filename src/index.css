@@ -1,0 +1,35 @@
+body {
+  background: #dad7d7;
+  color: #376fa7;
+}
+
+.form {
+  padding: 15px;
+  background: #3175db;
+  color: white;
+}
+
+.card-body {
+  background: #e1e2e1;
+}
+
+#creado {
+  background: #002b55;
+}
+
+.card {
+  background: transparent !important;
+  border: none !important;
+}
+
+.fa-solid {
+  color: red;
+}
+
+i {
+  cursor: pointer;
+}
+.App {
+  font-family: sans-serif;
+  text-align: center;
+}
