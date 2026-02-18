@@ -4,7 +4,7 @@ const { Pool } = pkg;
 const pool = new Pool({
   host: "localhost",
   user: "postgres",
-  password: "963574",
+  password: "tu_contraseña",
   database: "likeme",
   port: 5432,
   allowExitOnIdle: true,
